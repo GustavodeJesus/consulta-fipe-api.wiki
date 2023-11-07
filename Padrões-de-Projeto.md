@@ -282,6 +282,7 @@ Sempre que o cliente visualiza um veículo, temos um observador que fica atento 
         ...
     }
 
+
 ### Singleton
 
 Para reutilizarmos a mesma instancia, dado que não há necessidade de criarmos novas instancias a cada chamada do método fabrica, criamos uma implementação adotando o padrão singleton
