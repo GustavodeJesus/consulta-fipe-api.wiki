@@ -281,3 +281,39 @@ Sempre que o cliente visualiza um veículo, temos um observador que fica atento 
 
         ...
     }
+
+### Singleton
+
+Para reutilizarmos a mesma instancia, dado que não há necessidade de criarmos novas instancias a cada chamada do método fabrica, criamos uma implementação adotando o padrão singleton
+
+    public class VehicleMakerSingleton {
+        private static IVehicleMaker truckMaker;
+        private static IVehicleMaker carMaker;
+        private static IVehicleMaker motorcycleMaker;
+
+        private VehicleMakerSingleton() {
+
+        }
+
+        public static IVehicleMaker getInstance(int vehicleType) {
+            return switch (vehicleType) {
+                case CAR -> {
+                    if (carMaker == null) carMaker = new CarMaker();
+                    yield carMaker;
+                }
+                case MOTORCYCLE -> {
+                    if (motorcycleMaker == null) motorcycleMaker = new MotorcycleMaker();
+                    yield motorcycleMaker;
+                }
+                case TRUCK -> {
+                    if (truckMaker == null) truckMaker = new TruckMaker();
+                    yield truckMaker;
+                }
+                default -> throw new IllegalArgumentException("VehicleType not mapped");
+            };
+        }
+
+        public static final int CAR = 1;
+        public static final int MOTORCYCLE = 2;
+        public static final int TRUCK = 3;
+    }
