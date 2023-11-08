@@ -4,7 +4,7 @@ O Consulta Fipe API, consiste em uma API que apresenta informações de valores 
 
 Sendo possível, saber o valor de mercado de diversos veículos como motos, carros e caminhões.
 
-Essa API é Utilizada pelo aplicativo Consulta Fipe, na plataforma Android, disponível para Download [aqui](https://github.com/GustavodeJesus/consulta-fipe-app/releases/tag/v1.0.0)
+Essa API é Utilizada pelo aplicativo Consulta Fipe, na plataforma Android, disponível para Download [aqui](https://github.com/GustavodeJesus/consulta-fipe-app/releases/tag/v1.0.1)
 
 
 > Confira abaixo o app em execução:
